@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.installed.cfg
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+staticfiles/
+media/
+
+# Docker
+.docker/
+# Se você quiser ignorar os dados do banco que o volume gera localmente (caso use bind mount para o DB)
+postgres_data/
+
+# VS Code e Dev Container
+.vscode/
+# Se quiser ignorar as configurações do devcontainer, desmarque a linha abaixo:
+# .devcontainer/ 
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
